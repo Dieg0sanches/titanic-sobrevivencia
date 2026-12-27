@@ -27,8 +27,7 @@ ainda têm valores ausentes.
 Python, pandas e NumPy
 
 ## Como executar
-pip install pandas numpy
-python titanic.py
+Abra `titanic.ipynb` no Google Colab e execute todas as células em ordem.
 
 ## Próximos passos
 - Tratar os valores ausentes de `Cabin` e `Embarked`
